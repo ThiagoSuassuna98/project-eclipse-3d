@@ -4,6 +4,8 @@
 
 ### 3D Dark Fantasy Action-Adventure Game
 
+</div>
+
 **Project ECLIPSE** is an indie third-person dark fantasy action-adventure game developed with Unity and C#.
 
 Set in a fallen medieval kingdom consumed by a supernatural darkness, the game combines exploration, tactical combat, enemy AI, character progression, and atmospheric world design.
